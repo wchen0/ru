@@ -1,0 +1,113 @@
+{
+    "retrieved_at":  "2026-12-10",
+    "assets":  [
+                   {
+                       "writer":  "Alexander Pushkin",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Alexander_Pushkin",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg/960px-Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/01-pushkin.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  368886,
+                       "sha256":  "2c35206672c2d6efdd2afcb03e7e05199dd797c75e8920f6b5f08fe1ce44454d"
+                   },
+                   {
+                       "writer":  "Mikhail Lermontov",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Mikhail_Lermontov",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mikhail_lermontov.jpg/960px-Mikhail_lermontov.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/02-lermontov.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  346385,
+                       "sha256":  "aa93ed6d892113b198726f8f0c3c6fb74eb00323e7205206f22ffbbece4a115c"
+                   },
+                   {
+                       "writer":  "Nikolai Gogol",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+                       "retrieved_from":  "https://upload.wikimedia.org/wikipedia/commons/3/31/NV_Gogol.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+                       "local_path":  "assets/images/authors/03-gogol.png",
+                       "media_type":  "image/png",
+                       "bytes":  135482,
+                       "sha256":  "9f69beed240f062d30eac62a40c46d13daca98fc54c201098f8d9b25fe369853"
+                   },
+                   {
+                       "writer":  "Nikolay Chernyshevsky",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/N_G_Chernyshevsky.jpg/960px-N_G_Chernyshevsky.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/04-chernyshevsky.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  404007,
+                       "sha256":  "b78be012aefdc6864f7f6d9a5e8f100a5e55ad1e7155a7f4aaf44d6fee137292"
+                   },
+                   {
+                       "writer":  "Ivan Turgenev",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Ivan_Turgenev",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Turgenev_by_Repin.jpg/960px-Turgenev_by_Repin.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/05-turgenev.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  365178,
+                       "sha256":  "24d80c383ec5fdd0a02835444a84a6674a4408dc9f8acbf1a7886d104146f81c"
+                   },
+                   {
+                       "writer":  "Leo Tolstoy",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg/960px-Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/06-tolstoy.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  632067,
+                       "sha256":  "0a0f02d1dd79f9f160b871d705b800a97f5a5af0c7de75d161fc3ba1b3645333"
+                   },
+                   {
+                       "writer":  "Fyodor Dostoevsky",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/960px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/07-dostoevsky.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  219896,
+                       "sha256":  "3c86734e0db9b947d1ff51315bb55f9d63e6bf7abf4f707abaf37b78c0ca8629"
+                   },
+                   {
+                       "writer":  "Anton Chekhov",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Anton_Chekhov",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Anton_Chekhov_1889.jpg/960px-Anton_Chekhov_1889.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/08-chekhov.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  157169,
+                       "sha256":  "9c5a5b1e95f912ec416f6d3c4f640c165a46b6a13b3227b5076de8dec934dd28"
+                   },
+                   {
+                       "writer":  "Maxim Gorky",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Maxim_Gorky",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Maxim_Gorky_LOC_Restored_edit1.jpg/960px-Maxim_Gorky_LOC_Restored_edit1.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/09-gorky.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  299766,
+                       "sha256":  "525cb2227d25f29035b3704e708df67031c6b499ca03f0869429a27bd9b9b379"
+                   },
+                   {
+                       "writer":  "Yevgeny Zamyatin",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Yevgeny_Zamyatin",
+                       "retrieved_from":  "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kustodiev_Zamyatin.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+                       "local_path":  "assets/images/authors/10-zamyatin.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  123785,
+                       "sha256":  "6e7f1b7999f88466109a89000ecfcf87108cc05d09d5b015c7f1b68a0bf6a0be"
+                   },
+                   {
+                       "writer":  "Konstantin Paustovsky",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Konstantin_Paustovsky",
+                       "retrieved_from":  "https://upload.wikimedia.org/wikipedia/commons/b/b2/Paustovsky.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+                       "local_path":  "assets/images/authors/12-paustovsky.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  71895,
+                       "sha256":  "7724279a98204dfc3106707278bd7334e33e4337f63d9fed6b7d55c1f0bc66f8"
+                   },
+                   {
+                       "writer":  "Boris Pasternak",
+                       "wikipedia_page":  "https://en.wikipedia.org/wiki/Boris_Pasternak",
+                       "retrieved_from":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Boris_Pasternak_1958_photo.jpg/960px-Boris_Pasternak_1958_photo.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+                       "local_path":  "assets/images/authors/13-witnesses.jpg",
+                       "media_type":  "image/jpeg",
+                       "bytes":  251413,
+                       "sha256":  "300abe0b309c3f034e82ec589061d602b30739675761ba2527e7a629d0814e74"
+                   }
+               ]
+}

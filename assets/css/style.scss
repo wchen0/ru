@@ -144,21 +144,41 @@ a { color: var(--accent); }
 }
 
 .lecture-card {
+  position: relative;
   display: flex;
   min-height: 245px;
   padding: 28px;
   flex-direction: column;
+  overflow: hidden;
+  isolation: isolate;
   border: 1px solid var(--line);
   border-radius: 4px;
   color: var(--ink);
-  background: var(--card);
+  background: #f4eee3;
   text-decoration: none;
   transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.lecture-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background-image:
+    linear-gradient(180deg, rgba(255, 253, 248, .67), rgba(255, 253, 248, .88)),
+    var(--card-image);
+  background-position: center 18%;
+  background-size: cover;
+  filter: grayscale(.22) sepia(.08);
+  transition: transform .35s ease, filter .35s ease;
 }
 .lecture-card:hover {
   transform: translateY(-4px);
   border-color: rgba(125, 46, 46, .38);
   box-shadow: var(--shadow);
+}
+.lecture-card:hover::before {
+  transform: scale(1.025);
+  filter: grayscale(.08) sepia(.04);
 }
 .lecture-number {
   color: var(--accent);

@@ -15,7 +15,7 @@ layout: default
   {% assign lectures = site.pages | where: "article", true | sort: "order" %}
   <div class="lecture-grid">
     {% for lecture in lectures %}
-      <a class="lecture-card" href="{{ lecture.url | relative_url }}">
+      <a class="lecture-card" href="{{ lecture.url | relative_url }}"{% if lecture.cover_image %} style="--card-image: url('{{ lecture.cover_image | relative_url }}');"{% endif %}>
         <span class="lecture-number">第 {{ lecture.order }} 讲</span>
         <h3>{{ lecture.short_title | default: lecture.title }}</h3>
         {% if lecture.subtitle %}<p>{{ lecture.subtitle }}</p>{% endif %}
