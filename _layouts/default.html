@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'zh-CN' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#7d2e2e">
+    <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | escape }}">
+    <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+    <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body class="{% if page.article %}article-page{% else %}{{ page.layout }}-page{% endif %}">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="{{ '/' | relative_url }}">
+          <span class="brand-mark" aria-hidden="true">Р</span>
+          <span>{{ site.title }}</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="{{ '/' | relative_url }}">全部课程</a>
+          <a href="https://github.com/{{ site.repository }}">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>{{ site.title }} · 在经典中理解人、自由与历史</p>
+    </footer>
+  </body>
+</html>

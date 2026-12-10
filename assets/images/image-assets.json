@@ -1,0 +1,699 @@
+{
+    "retrieved_at":  "2026-12-10",
+    "note":  "retrieved_from records the former OpenAI cache URL, not necessarily the original publication source or license.",
+    "assets":  [
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/0eUTPXhL8ttVGUHYLbzoScw8lfQN-u9GykxMc40I7e5q8ca8pbsz8YzndefA6OjiPpOHdvSvjlJLcJyk_aXc6c6b-UUMZ7rI3UxWLc1cGv2r9Gb7VDgPgdrFJzS-iaRQaPbgiwVFIc0lukifTRGS9MWwJjjZcPla7MFCzmVIS0Q?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  240253,
+                       "sha256":  "355316f3fe091f26f536a1b4fef75b17f63b85256e26bfc2b4353069952af814",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Congeniality"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/RFU8ZUp3yjSF1lgElD8WyhPgdGeXDaoYtECbUKL_5i-XmkfE-4Z-HqXAWzYucBmmDgezcLXmxgPO4fZWn0IYg4whevgOC-bIeHj0IIv4nW9RAMuYcvSsQNI2C9EtvgzyCbC5Ltlc4o8_LdXPMnSypcRGwqJedMFbhV37ocbOH8c?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  154422,
+                       "sha256":  "52d51dd16d7ce5eb8cb4b81bdc0d7266861d9585bb814a9c431f6e68e3cebedf",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Peter I the Great by Hippolyte Delaroche: Fine art print"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/003.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/CiueUvQuYYH44M43ZNOLPjC240LTaS6fnPeeIwQxyIO2TwcMq5r7EbwMncxzXhFt4FFNOXctVlv7td8ebwJjuZIqE5l96O7PkVBdG7vr4CBT7l7lFE9xtLxf0x3cM_YXWTKSdKqIvA5kZr6PD9NGADAtZaWR-7-6bhKZYYcj_UU?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  194070,
+                       "sha256":  "4340a5e6119cb2a3003c1143aba48378e4e9b2e10a01066b548134f54fff9e01",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "File:Bronze Horseman\\.jpg \\- Wikimedia Commons"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/004.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/jrbgMlUI0-muY3OQN4rXsBEPWuvse_sLnbTVie0jwXckLB6lOdKG1FYThYZOj8zZz3O5e6eYInXfHVO5L9bDFslo68WHh0obvlXtv5vgGHZEhV64ffTxrDSn3FpZprxgscj4Nqhhz_jRfTGE5_3WAroLQSS6T8l1scpjESqpITo?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  59194,
+                       "sha256":  "d59f3fa4503e530e0c63e388e13c5329856f2e6fee8af666ff9edd924fd8fb35",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Наводнение 1824 года изменило отношение к природной стихии в царской России — Национальный исследовательский университет «Высшая школа экономики»"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/005.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/NAqyPw8nlq9yWkA9IXUXktxwQ_R94zE1_RFq4Hdj6HArwFg_n1_F_n7UdFoCSUus97ewFu_93jJByw8tyHB6jGrqOffysKVu-qEW0RhBZXonwPscI1BUK7loAGYrL-MJaB4VEqb8TdSNmOnDob1qbudpmtcFGxaM9Pr92pXvV1c?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  212510,
+                       "sha256":  "d86982362a302bfed49b7b4bb25c198e2071a04ac5266be6c03efef9daa3e829",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Obtenga una copia de Bronze Horseman\\. Design for a cover to Pushkin\u0027s poem\\. \\- Alexandre Benois"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/006.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/t_jUQYEms_gtX7g_i6K6x_sGiq7K9LWLMEOTEC1MEeeXOi7uq0_4HeN-huvKw-wb4xq7IDfkG80OWVlZzw4hgWNUNyFP1PxJn3Zl15nAhjijuz-wZANxkdU-hK8Y9PneIkdz_MijXm9NCMOmOOUj5MpSGOq4EJRW-eq3XSilBoQ?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  239192,
+                       "sha256":  "5bda91b3129e9540ac9f34c56b42e021740c5d06003e49493fdadca5665c7266",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Александр Пушкин\\. \"Капитанская дочка\"\\. Иллюстрации А\\. Иткина\\."
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/007.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/3o_SjUtl1b2WwrH_IcCTmR1g-Ksp4djaXXeRaSiNAsYuk0epw54wsZ7OwBhBOtThY2IeBm6beEKCN8W_h8H8HEifumPROd0vCSSwBMcAnrm9PhYDmEpyWkCstVNiR7GLsb52N9yj9w2sGqI6H81Exvuiq9vJiJvGMItvuAuH3os?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  161757,
+                       "sha256":  "7fcb4a9e57999107a62e3d9d4ee4d934bdad8105b37f4eebf10f237430e38375",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Как восстание Пугачева стало самой страшной крестьянской войной в России"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/008.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/J9qxi-dRcF4RpYrdFRHlaAHd51EeKVJiBcjrMd9gm4QdDXjHmUU6gM6cGuzBduQXo1c0Dmt-u-tlJh_N1ZbuBhcJc9fQEiC_E5Q-IUDflCZ05pWx9aVbuZ95jaF3pt8x8frrp2V0TZ3qIlHYEu_-Zxv8I8A4YQMw18-9-9TqPPw?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  65475,
+                       "sha256":  "2acc548f107c7400553808908d788fb4218d8a488b58e80cb8f896b50d299ddf",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "The Walpole Paintings at Houghton Hall: A Brief Homecoming \\| The Tretyakov Gallery Magazine"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/009.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/By6x7bhrI89oTjmSSxex-_soawadAkbP6neoq8aldG6b_SmZHiAXFhHvx-QQUzoiAwEI0bDsURVfjilvpLFHaHCbSESjvcYnQfbGOh7ji2gvpK3K5O63dcfengxM7fusXXklpC_YHM7g7wHhRDXIuwbEzGTgz3p8uOb10vt-DOw?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  121594,
+                       "sha256":  "0f836dabe17e56d74f98eed0158c97e745e3c41e24a0998a6ff10774030f3813",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Alexander Pushkin: The Captain\u0027s Daughter – Karusel"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/010.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/p-_wNQKHetVJ93PyfnaTY6aZIYxNIFgCu9CxbJyNJ8s8AN_crMRYhKVLnxlYjKDXMpvXFjsBDbGQUS2LxhclnN9lrP8yNBcGPEGE8lgl2JJ425bH6I-kUAysCJDMHASAiFSpjVaT1syIyAdBVlEaMdBrBvyBKSjXZMUiACpotyNv1ZQpLD_7vdx_q6ZdcfO_?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  147729,
+                       "sha256":  "5669c659129d63f8bf42546875822b0e1468081c9f9d28cef29f04886e95af13",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Autumn foliage in Catherine park, Tsarskoe Selo \\(Pushkin\\), St\\. Petersburg, Russia"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/011.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/zLZNdDzRLkTOO27AbgGDhi-jzhW4NS23qhCmK_jB444uIpOg62V_-3Ku7QKQljUo6X6U_vtlsegLaGU_aq8laPTRFeKt37r2f5cc0aLKT7xGA0pjthcDlTzGu2TDk-IbohOlB-dL68CcUYQx7y6lTd4P6SxR2tbRI8pJE5oKbvo?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  108315,
+                       "sha256":  "5421553427a4cfda428f942a105efed52d1c65ccc18e615762f208efb4dcc850",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Всероссийский музей А\\. С\\. Пушкина \\| Оригинальная графика"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/01-pushkin/012.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/_yN5S_9zlyhaBcEo1JloSVVWOxmOklWNsffhb25n_fxqqciIh-89I_PhmizhOmD6JEdX5SPoElQldAqNGuriotOlE8l5YUHHaHGseLceHEw7IO6zHJQzL8eNUale1fPl-YkV9ZcUdU33UIEYsO2GrGtrXHOb3xQqcXCzw-h-7Qg?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  137519,
+                       "sha256":  "7992cc582887e6c96c9f734c22e6941521d96c7a6cb0a9766bbd0c0824f0ef43",
+                       "references":  [
+                                          {
+                                              "article":  "第一讲：普希金与俄罗斯文学的自由精神.md",
+                                              "alt":  "Дворцовая площадь в Санкт\\-Петербурге – история, интересные факты, достопримечательности"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/WcEjygnDqq90Jh-TM6nJyLmc2xY6rGPZXvK60K6iFS25OZA51_46eGxCV3dKgb8gdCMID_P6CleE2Gn-NfQ3xBXVwJyMOV617GBxGk5TGB3sSrWvoKBbJELW3_fLweOLiGv1fzKXfAG5Mwn4oAp7MP1WL8IJ4KPKMpwXY1bGw5A?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  68887,
+                       "sha256":  "820e55fded47c0d25673c0b3563b4701b4ff2316a005069e02408a8667b59de2",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Петр Ефремович Заболотский \\- Портрет поэта Михаила Юрьевича Лермонтова, 1837, 36×28 см: Описание произведения \\| Артхив"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/zx7aPculkAI1Sko_z2yTNACdNqLxmRCz7Ql8EjXRWv4bmK9GZ04DJdldT8pv3Z_djt9sQgMMtG34AfCkFOC7fQ6eTMAl9vVSYXPVqU6aRLz1rvT0k2m9S4qXOPEQPo8tDjOV11RXz75bQRX95nCOjYPfL72FOlNjeSVzchM57FU?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  164624,
+                       "sha256":  "1e26a716933f5e680d952c720720f0a94696f2c7e6b90970dc65b192cd03be06",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "₴ Репродукция картины море: Шторм приближается — художник Айвазовский Иван"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/003.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/EMq6-Daj_iNjHMpq34u52ygPDVctPwAPo7865s4p8JqNKfAdQWv-g0VF40ZfmQw8wE4ghWoLr3NjOF_73jJwdhBiWsiDzcJLiPjqwGVUzXyAjpxF9nMaYxDD2d78RhsMdSNPfhPNJe0zgtf_zuIBH4WBTOYcN6R5KEnmu-T3Sp0?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  141420,
+                       "sha256":  "83b015a0ffe916b5fe32091fcfe2e842bd401fa360b9b53cae2e345f99f9ace8",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "A Calm Morning at Sea \\- Ivan Aivazovsky Paintings"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/004.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/SQ3RN9VyLHvEM1QaZGtHhK0ay-_1Wk4cDD8lNsYRodOOClNDcdXnKMo3PwfQzVvdBvamYaSXH5pnLQ5OvAB50TACRnWkQk5pbOIrSCXubIiCcnjgKx2i4U-wd3sz8-_vmyvfWDI63HFQvwVUjnMlCOxIZalRe0x59-7JpvkLvBo?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  67878,
+                       "sha256":  "b88d968b80c2bc6ee7d17dfc30991c4aec979ceca3074ad468c0d3f8555a68c4",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Hypnotizing Translucent Waves In 19th Century Russian Paintings Capture The Raw Power Of The Sea \\| Bored Panda"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/005.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/3w01AS2FdT2AnLFH24Qz2k_0eC03XhSpp64AIvCbDI2NCMPgWPd_0eOVWlVucl0SPufBAbih_SLRVlcDOTaBZJG7CM9NAxDgqpAvV3QSUc4U17kKxTvtPiJ-S9vgTCtiieKOOcnUxdhR6TA-FN7BJHrHqPlnRckwewsdxl4ytGU?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  130629,
+                       "sha256":  "460eba651cda2d12777c3277c65c694a5ed3b63d063614a81293388f47ac431f",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Демон, Врубель М\\.: описание, где находится, история"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/006.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/WpX40ijMYIKJu8ouwZMECPVL8UB8X7f6ekLc2jJjmeoShRzttKlhd8qsWw7EhC-gCl2dwY7j4pc0aJj5C5Nxp6zaOsivHtS2jPLQs4k8LQE710X1HfOvPGTUP7ZAGadnxDgPVlOqEVo6Ch3sIa6pT1I82Ahv0hv7agYSqZdfUQQ?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  61672,
+                       "sha256":  "ecba626b389f515e5cad476b9fb9a68749e6857a514fbe224973d37088d96f76",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "File:The View of the Cross Mountain by Mikhail Lermontov 1837\\.jpg \\- Wikimedia Commons"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/007.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/WZeDol0dQSt__GkgtYgfsozwqEdBacsVcurdoq0ZL2876JoKaqqTVAKoXdPyyl34o5Zvs6pa8F_SK_sZrdqk5JSgzUe7Ec61XaimsXwTHJqJhAHJHQXwwKRoWyHOWgQaeCrGzxpv6G5UP7r9BiETfNG8kE5IGMwrGs46qG_mbOE?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  41179,
+                       "sha256":  "16ae8db18708827f1b149ae6488c4c0b7e0ff708c3e5665e3183a22b28f60394",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Пейзаж в романе М\\.Ю\\.Лермонтова \"Герой нашего времени\""
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/008.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/lhOm6K_mJJCbKeTdjZFi_TmOQdkRQM5uYDU0tBxZnYvojaw4155zCsK8hD1HrbGtoVYH8rNddPuS9uCIy-WuUBpgxObHT11ckFVwXCi0EPGZTgYapHUQobRHk1KS16-7VVEZmj-hv_IzuiJ2y82rDnyI8idVPae9nMc-Hj0iTg8?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  58043,
+                       "sha256":  "5f8ce2da4a3af6e342042740ce9968f98bba4dc6a10c088881bf5344efbf76b9",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Русский Кавказ в картинах художников"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/009.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/qzKdEHsFlwXEiBKzxOhrBTqyw5BVkFJ1UbXTCSxEQVa2VMYFZoP0GHAkt1u4F8dz3WM2rRCd6UGrApgoSqHlMQu7Dp3Na6UX424q-UVv6Lf0h0zTrqc85wuHkuI1XHSo-sa24wn4WxBt39hFXlT2sTkufZ8qb9vfAnVL1GRfHXk?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  217816,
+                       "sha256":  "6634737c4f5a33788dceebb03065c880b709758bb91acfbab47e63a024bb2bd7",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Передвижники: Революция в Российском искусстве XIX века"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/010.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/SVo4j_dSm3cYVf_7QvDQbg0KimDSj0UTqZGLUvTmeS9fvQri5U3D-r4VF319uj-kJAJIQZEjn7b8PAYBkPI5smv9V6iGJ0rHCpcz404JrnC6VlfZVdCnuTlHuXJ80z6dhsKXkwB6H0LfTg9aEnY7dBirJ4kBUTJKlii8ArArlaE?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  102177,
+                       "sha256":  "b14bf7d44fddf7acec699fa2b7b4bbe14d7d3293fd5706ed581356f36c534b29",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Über ewigen Frieden, 1894 von Isaak Ilyich Levitan"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/011.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/DufLUclnwdWlA6ynTOfaNrrshI1YkgYIYItmKVr4OqmzrfSCmupXM1gfigyCbtf1JhUmRhvgl_YRUKxtJ8NKZAgl-3aRirD58j_NGQam5jbW7tdcjo8NfPcl4bXAqrToPQxIZx7AVm44t_ulj_C5T8W1I-WqPYH0mgYf9D1Yt2w?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  203321,
+                       "sha256":  "aee4a506d3bca41dbe87a27f202dd069a28eeb9541276b6835a4e7ad73ef718a",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "Скачать обои Шишкин иван\\. рожь 1878, Картина, Масло в разрешении 1280x1024 на рабочий стол"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/012.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/rZ3anOCc0A3h7viAmolXMDEj_8lX2gRx6-pnI4UxY6srXe4FMFKniuhDsricH4onx4Jhls3AJmtSf3y3EgvTKrtRMHoLcptqBt9T0Q4E3GB7KeOq7vb6FI6gFqS5IPx03QULihelsDN4Mmp3oGZG6053mTghhsc9WLUixCuSu08?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  108467,
+                       "sha256":  "0b27e14f78f760fa05bfc9b9eb8f3ff71c2a4cc3ac8c36db22acf9a5aaaefe5e",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "碧血书长空 忠魂铸史册丨山河壮歌\\_旅游资讯\\_南京市中山陵园管理局"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/013.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/FAzgBHBfLsTijYJHkSxjDiklyUy1HXtVkVYcjythBnPGiuM-P_4vx1jIrZGbmjaATwJ1RReK72BUNV7sUcDmF8aCys-ixh5vuJEotbYkJwRNd2nRXYLI1BiIegPlNlvT1EYE4OX45Wha8rCbN62FVQ3j31_1q8RyiLp3hHr-0dQ?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  76904,
+                       "sha256":  "1664ba30c6dc150447d25701921ddfb5075d2650f15c00756e2e5fdd1199afd8",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "「飛將軍」劉粹剛少校與他的「生死戀」 \\- 雪　泥　鴻　爪 \\- udn部落格"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/014.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/X88MT-MJmS2gjzDej2dV7NfwNZ-yM8oyrB5iX8kurVERlFnytNf0qvIEMDJ0uByItdM4plFV9A0mjIYgs8hioFZdz3j80mKm0SlRP3sBMYmfGNvDTqL0DvNCfK_xAh3sei5cdW7vhWIZR6C_87o2bWq71M1_ehV6O7AqgfgMSjk?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  87125,
+                       "sha256":  "a566abcb8abe9781882a072e086b372df49204b65354646226dbc6993bc66da5",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "80多年前，他们为国挺身而出，殉国平均年龄23岁\\_京报网"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/02-lermontov/015.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/DUEsEO1TFnKppbhXkAdkNlwRGkoMM2nQm7lKKI00swnu-Sl9MpSybXNTA2qGJyRj7UnzGNYBRVQUryrL1B9dDMAzJn9WujsyDa0FpsUIfTq76JEl_o9uR9qU4KrNj3SjX66QrpooG2fwVnWsQKBZT70MV2qxNN6WagfazkLqJ5U?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  155176,
+                       "sha256":  "79775697e4ae276867d56fdb76489d5fb5f780419fc2aaa24cf0005011aedd8c",
+                       "references":  [
+                                          {
+                                              "article":  "第二讲：莱蒙托夫——忧郁、反抗与爱国主义.md",
+                                              "alt":  "«В чудесном городе Петровом»: Петербург в лирике Анны Ахматовой"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/03-gogol/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/6sYgNPUx7sT5Fq8yTRKjrua9IKRNJDyFQDNQiaVYDVkrEUc3M5R2Ukp1J4o3VhZyGjlJi7gY2J_ZtuOpuF9SWl-77XNTtFKaG4kffOSQcgl7huEEIHThuDbYA2jsTYi4PS4V5khffGkUaz7HhYWVKEitrlaa3H9WrS_qIUL9gxY?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  51203,
+                       "sha256":  "682b58b629ef2423b6eb6cb8eaaee19a96184582ba43fb912cc5284d0d812712",
+                       "references":  [
+                                          {
+                                              "article":  "第三讲：果戈里——讽刺文学与道德救赎.md",
+                                              "alt":  "РЕВІЗОР: Микола Гоголь \\- Зарубіжна література\\. Підручник\\. 9 клас\\. Є\\. В\\. Волощук \\- Шкільна програма"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/03-gogol/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/KQpsBy34_f5I3kIKaxQm1Be_uAa2VZXMTpBKPjj6PloiseZSGjlQOAhOLiRWttPiN4l4pS5qH8jJ1l6vnMoJrMcZV-85anAIHl1H0TMbWdyoVhNdwaZquuVFASeBEAPsyCloWjYrzOApuSzPT0PmvUHyJdWFeioLxM6xX4rZheU?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  149345,
+                       "sha256":  "12a9e787805d17f6aa8440669dabf83be83b813bf8404c2baaccd11aeeab76cf",
+                       "references":  [
+                                          {
+                                              "article":  "第三讲：果戈里——讽刺文学与道德救赎.md",
+                                              "alt":  "Купить книгу «Мертвые души», Николай Гоголь \\| Издательство «Махаон», ISBN: 978\\-5\\-389\\-24392\\-7"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/VJuPK32k2qGDFrIR1aOxA42lbNxHtRPXLe65tfshjIliJA1n2b38F7VcsqDlr9ahMqSf5Y4158xOsfl3QyvkV7PmFn0nQxilNL0MGAM1VYPjDdzHQX51gB0FAjnKvQMhcfs4A9vZCa4V_4FAS67TZatGrkVKneimXe14IB7ZWHc?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  18227,
+                       "sha256":  "37fae768f19a2e0077063dec0663687df761310699df1578f1943d0ce89daf3d",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Portrait of Leo Nikolaevich Tolstoy \\- Culturical"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/yMu-uIasxsIV9XAyHy4bsnroz4Clw_leDmAGqCYJ-ZZIKlqm5mF2GJ-nF1FtSHpbU-dg4ecWZC7MjOXHIoE6I5WL-Z_TjnWF8_T5TX4dAIJsaslfgDKeRS5tgbv5XWBBuVE761SkEsmt1n5pJ5-l0aUrDehMCIWtRNobUCNJnEg?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  341366,
+                       "sha256":  "167a45f0c7626a528bb2378faf723943dfe0249f444096c105ad72ed8acfcc95",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Любимые загородные дома русских писателей \\(ФОТО\\) \\- Узнай Россию"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/003.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/U_NyS6HzC9aAQjYu86XwGT93wwC4iGvhyrluDtKkWpoJTAK0zoBzs_jBMnpcBByjjd1HqvdZuHv7fcZJ0yLTDHXRfzdtouImSJfjTgok0r1aP3DTGvHy6rHu4nUK72x0yiWJS-ORcrqJsK08biqR2BTiOV7SYTd9e6pL1bICjPE?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  236902,
+                       "sha256":  "2de3e0f1106a06d7db013e6efd68b9f5d537951bf601cf56af00da4e970d26d7",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Толстой Л\\. Н\\.: Анна Каренина \\(илл\\. А\\. Самохвалова\\): заказать книгу по низкой цене в Алматы \\| Meloman \\| арт\\.1226794"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/004.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/Liphrbix8TB3ndQIAU2Puhp8-uIPYfoNNjDj9g7s2RyYsMxl6wOkvCjFOwOWnggF_O18tJZPJo0c2G2yUNqadhE0U1EXND7onO8Bf47XBYl6aK4PyxpGB5-TarCBnv-ifxzu-NmMfxBNxxKbTR5Hg_vVj48yZAp9zRUhE4A4NQA?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  56976,
+                       "sha256":  "dad297d96310722f216938e0a24395084f162690c66e177437152ac89a285610",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "15 Captivating Stills From Anna Karenina \\(2012\\) \\- Our Culture"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/005.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/1jPm045g4uo9bqqGVyZT082JbdsO7bXbGHmxamNZkUhmER39GybvZ1zZXdOryh5pYgky0O2I2KVeZHSU92aPExfmjEvmbdsCWq-ZsfMveRneRI2kDVyE-j_W71pZvywpx-ZGJsjat_tCbrqSnC_-DyS7j4hlcdFiNn0Z2v0H6j4?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  193450,
+                       "sha256":  "43dde14060d4756560f5d3da70c52eb94e5025c46c4bf11e7ee955f9e71d2189",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Толстой Л\\. Н\\.: Воскресение \\(с илл\\. Л\\. Пастернака\\): заказать книгу по низкой цене в Алматы \\| Meloman \\| арт\\.1387327"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/006.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/uonoqFML6vP5iFzzGSiZs0ZXAHJSTJITc9FIFT9cav0jy1gN4xk6hW51a4tdLK5ev5hZ74FTCNUYXaHq0HEU2rK5plKYaUM7rgo2DlwEJ66Pow-aQX7snUX73SDrm4JOWw9Kf9YPoMz1j_zExjHSjyd3tZ1mUxjzYRBcEx0ZR3I?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  316987,
+                       "sha256":  "d55fbaf0412b18d0bc150aea2a5f23719d27188eaaee2592fe4cd60b457351a1",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Лев Толстой «Война и мир»"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/007.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/4shWLSrlQKmXdCLBjgQrZRRhgqitxs8soL3V9R5r670A_G5cCT64PRop8mdKGYwYuOr3G9kBUCfkjETe3Hip1UluaxGYrPTOgYMbnCjCJtDLTdJK0Sr9MLe1DfnMehXDuHMwCTATQludIMC1zzncvdnt7btGppBe2fRITVHF60g?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  60315,
+                       "sha256":  "b851d196cf886ef878f430e7ce2f3214107bb412639b8e551881aad989d93eb0",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Дмитрий Воденников о смерти и нежности \\- Газета\\.Ru \\| Мнения"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/008.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/UZKgFJSI5xA_fU1XQp9rTN885rsFYwvG6IWdd9nupwEe-R5tTtALYBVBaKGcf3K6JWXr0gN87ZKZtsFgWvLXNef_n7_KBvHk_8M8pGLV3yVAa3KPq8rcABw48oUwFks2k0WVdX0oR-1Arussfpg15gfanrdJntEaMO-Ne3mb37s?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  236873,
+                       "sha256":  "113ef4f923c4ebf4f74c25aa0e9f2539d317a4655098a362adc0f15fd562ec5a",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Шествие непобеждённых\\. 75 лет параду на Красной площади"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/009.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/Yn9c5qP8i36Gin_SNhQfZKjA1fr91WC2Dy9xAXY49tdbnocLMI6ecVBmelhVqe-RNBpUXybSliSKDBUZ32NpaXYDoJJqvgIJ-63xIW8ne9amdHZTelJMTOzTs06bXDPixqTc6a3sbT5V-zcv6H3gqtOwpS4ymv_vO9a1ENqEXDc?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  75318,
+                       "sha256":  "dc460df5de25c0fd0675f49955cb1489333bf0b3e1d0f7f25371a95817d163fd",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Возвращение"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/06-tolstoy/010.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/qW37Qm3Ilw7v0o3NkfI7-HplBWdo-UdDaOwFurzUuzfru4Dv_ATAli99iS9-oOOuvUeRChJyOwhgBDXJGN6SbG_M5us1_Pc4Z3c5CDfmbhIvEAcnljKj-YkpyXLalVdG-CwlYyVRNpImHhhPUvQIl2FB3ngmj0EaxPMER_SLEhc?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  266720,
+                       "sha256":  "bcc30915b990bb662697914761bc1280946710f548e276053cbd7b0af9badd47",
+                       "references":  [
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "赛珍珠的中国故事"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/07-dostoevsky/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/dGJXge08pQZqMcRi0gr3CrtG35jMYbPzTrwtlT-ul8YetkUZpqMUolIl_oKwhd1fdoJT6zY-_S_rKWBkN8409KNPG51t_GFjodz6dwkb6a2jWkyNcI9KLhgwpUwUzurL--PvC4_wuSS-ZjQUxr_KA-1etfYTk0lXwRaQgasaqwE?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  79143,
+                       "sha256":  "7b87dac44618c6a0cb0a4638659986e230853311506f6157a00ad9ca80262a3d",
+                       "references":  [
+                                          {
+                                              "article":  "第七讲：陀思妥耶夫斯基——人性的深渊、精神自由与信仰的追问.md",
+                                              "alt":  "Достоевский\\. Вспомнить всё… / Централизованная библиотечная система Канавинского района"
+                                          },
+                                          {
+                                              "article":  "第六讲：列夫·托尔斯泰——道德的自我完善、现实主义与俄罗斯民族精神.md",
+                                              "alt":  "Достоевский\\. Вспомнить всё… / Централизованная библиотечная система Канавинского района"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/08-chekhov/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/YX_AehI3CRB_mdD-bspoF28uukdG7vnaXIY841EbHcMXHc30xoecQwsn8GxPeLgewXg_pElQ4EID9AB5I8995TbdH62XwPpU2JyTJ5BxAutmJloFrSJSDuzOzbIjgxEC2jHhT4xdzwGrwnPcIa9lUFfrfbAsdEHk7EZpaHYdkLU?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  167862,
+                       "sha256":  "b856e69b08caa316d4d64efdc799dcf436871765e9cb664ac8d77913bc2d6d8c",
+                       "references":  [
+                                          {
+                                              "article":  "第八讲：契诃夫——冷幽默、生活的荒诞与人类永恒的困境.md",
+                                              "alt":  "アントンパブロビッチチェーホフの肖像、1898年"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/08-chekhov/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/zoxrtCkjU5pNcXnIKBoT9Qojo_7IxpseLFVxmkmY-OFIu4MO6SCMlyfcQL_HUc9dy3gHi3SRUIFhVRALxAsHTMsjYFmP9OrJ5gu0LqHtYps92_iF_R8ISnHNwQ1WU9M7-FwDKYhzDA1iwjtFju336sH_-InFdp8nkuCKZF8-sio?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  173858,
+                       "sha256":  "5d4fc48bb48fd52750d13a82c9dd26f4a679909c537c8846d5e771c870ee96dc",
+                       "references":  [
+                                          {
+                                              "article":  "第八讲：契诃夫——冷幽默、生活的荒诞与人类永恒的困境.md",
+                                              "alt":  "File:Anton Chekhov reads The Seagull\\.jpg \\- Wikimedia Commons"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/08-chekhov/003.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/f6oFR9-JR_PsF6d-sCHwOnRezOX92OApCnnXeTyQKMtAdoTiKPbEYojbOU6dhKL-S6sXAJs1n6nzpdvDGWtffQ6_sdLBnFQLo06yprwfYNQIbLGnStvopU-O_ukb2sj4ZVjIbcxuORJcqZazY6EQ1cYAzetNqn-KCSR7iAh8Xnw?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  206519,
+                       "sha256":  "977a527e759c590d28f636daea8546e6551de72cb5113a57628c5a10598446fd",
+                       "references":  [
+                                          {
+                                              "article":  "第八讲：契诃夫——冷幽默、生活的荒诞与人类永恒的困境.md",
+                                              "alt":  "KONCHALOVSKY, PETR \\- Maloyaroslavets\\. Gardens in Bloom"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/08-chekhov/004.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/vk1x5dK9NgmoSsvnhU33vBKnciZZFO7MN1Dv74_1NwMpsKpgv_PPv8W77iafOWnPf-ghZnyaMgNNIOiXDLbkfJGb8faTofiZYNclOCaVYohlY_p0AXajay5D45vn9pVu_0F0CPRFi3mAEmFFd87ryMVbiTl0pcRzgNYd1goCIr0?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  158770,
+                       "sha256":  "b9a5e2fc30cfb59b2dd3d0e927acb8becb3144936bf2758d448f1392178e13c3",
+                       "references":  [
+                                          {
+                                              "article":  "第八讲：契诃夫——冷幽默、生活的荒诞与人类永恒的困境.md",
+                                              "alt":  "File:The Cherry Orchard \\(23028485393\\)\\.jpg \\- Wikimedia Commons"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/09-gorky/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/3Iu8IaFa97y7JNmytqCp9uRNhBBXkIXUw2sFK8Qo6aOU6diVOQb6WABGm0owgxFhuqFvGwD8Q2ew9i9K_ZlCBhzwY78eyLppI1T_7x6zZPzxCmF0pr9eDpSotsS7njQ5XPN9k1zZqPIgao_B6f7RCQ7Nu9a8dBm4tbRuEtaqP8s?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  42233,
+                       "sha256":  "74efa84afd125d3f05be69168f2178e9cc77f259cab7374592b6aac0e1b592cb",
+                       "references":  [
+                                          {
+                                              "article":  "第九讲：高尔基——革命、文化与人道主义的困境.md",
+                                              "alt":  "File:Maxim Gorki in 1930s\\.jpg \\- Wikimedia Commons"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/09-gorky/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/R9E21Gw4JkPQ3gPRlsMXjZAb0EHh8DdCcXRmhaMJIDkSr61yf2qUh-Nm6ABZE4Odc2qvOnQQxM9u0RulFG63UkAz6Vvy74fn3Ta786XTXkrkG8_xtqghJQuUAgYzbYT2JoD8cAKOw3mqYHPcfYQ4O6Oreu3u33wCUVfXw0NWPbo?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  58944,
+                       "sha256":  "2764bde8539f37f52fc9ee5a8884146f7e05c4e14bf19c4395fe36fb7a0342f1",
+                       "references":  [
+                                          {
+                                              "article":  "第九讲：高尔基——革命、文化与人道主义的困境.md",
+                                              "alt":  "1933年的五月 鲁迅为什么穿两件毛衣\\-浙江新闻\\-浙江在线"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/10-zamyatin/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/sWv56hwZs-3_5V1xgWt4333mJqkKYTbq9ocg3tZpR1kwiw6sUBAe8VjReh3Ug1pt8tSMeh3sCPw7ZXz7tzJZUWg6K6tFkxwuh_iTwJLblrSmTn6GWqh-uPawr3RKf5mB1JC4uH5EtOKPmlCgHD6nnNhj0hhEAW9Viv6kfVOGGts?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  33191,
+                       "sha256":  "6d71d304182e3c78a5ef307d7fe1b3b768ce58c254e5d7cd1bceb6e188b45892",
+                       "references":  [
+                                          {
+                                              "article":  "第十讲：扎米亚京——《我们》、反乌托邦文学与人类自由.md",
+                                              "alt":  "ЛИТЕРАТУРА РУССКОГО ЗАРУБЕЖЬЯ\\. ЕВГЕНИЙ ЗАМЯТИН \\|   Национальная библиотека имени С\\.Г\\. Чавайна Республики Марий Эл"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/10-zamyatin/002.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/4JhRHwGzovRG_TxUmXdTcpxzPvpZkwm07l5kSksxwut0Su3mrrb5WpWVcp5_OfrhjPUYATtQS5TX5jnt0G19Ahvf6iLv149E5EOZ5nDUY3UEHGs8huzgXFtxc9cLEH3_S8Ubkt5mnlDak-1MaEWo-rgnuecficn9Bq33MKDP5HA?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  134032,
+                       "sha256":  "6f5279f8025957654cbb9c5f15a3cf551ccc71a21d98b65e8b779c05e286c208",
+                       "references":  [
+                                          {
+                                              "article":  "第十讲：扎米亚京——《我们》、反乌托邦文学与人类自由.md",
+                                              "alt":  "We By Yevgeny Zamyatin"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/10-zamyatin/003.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/xV_86g2ogmxuj5LkVeEZsO-SZxAVu99wRzg4YSy0k7o5o8ZLA15cXg-eXcMzvrMdyaWl1GEWZ-gQbhGv7LGnrtcBcuNO3AypyiHmDRKDF0ogMnSHOP91iFWdoJJ5eG98m8Mabn9ahuEyWA3-Fa3yBkkZIKRxCiRGE099ZMOkUnM?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  52447,
+                       "sha256":  "50ccabf9acab133ae1af4da0e38c031feda2d4e4a6f9478353892eda3520b97e",
+                       "references":  [
+                                          {
+                                              "article":  "第十讲：扎米亚京——《我们》、反乌托邦文学与人类自由.md",
+                                              "alt":  "Aldous Huxley Vintage Brave New World First Edition First Edition Available For Immediate Sale At Sotheby’s"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/10-zamyatin/004.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/3PbCanpiKcf4lyURfjiMHTtMLdSEnYlUM2plznJRJLqtIf5JsAnHp64Dapo0SGyPpi65fhL5wNI0sTuLmuG-HnTAIl1WCxZ1BTe0-m9k7yWP7jOIYDsLXScwiOyyn9Mm-V0JoDG553IR_s12yPFQYbIsoWD9kP9_b7ukwsb0SNw?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  76066,
+                       "sha256":  "37c085ce8ae525a41206bef7f9750c705ec8ecba2d13e8111d00955d7c75aa9b",
+                       "references":  [
+                                          {
+                                              "article":  "第十讲：扎米亚京——《我们》、反乌托邦文学与人类自由.md",
+                                              "alt":  "Nineteen Eighty\\-Four \\| George Orwell \\| First edition"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/10-zamyatin/005.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/6W1qNxfYAKTkbpTlVVd5sjyaumE048NyxyLp8i5t2OJ3esDCKMaGEenQxrR9OK7s3o3RIL1xIV3AsiUTf84NYBv9i-9n6TyA0yP8b9q54ypwjJgmnq9Cc-H-yg3tCQ9fc3sp9R4dkJAwdm_onp0UDjavOg46nsctrsoThlbixVs?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  105626,
+                       "sha256":  "acf262543872890ba7a892094cd1fbabdaa107c47ec74a3e7c9cbd2a9d9c1ec6",
+                       "references":  [
+                                          {
+                                              "article":  "第十讲：扎米亚京——《我们》、反乌托邦文学与人类自由.md",
+                                              "alt":  "Aldous Huxley Eye at Alfred Willeford blog"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/12-paustovsky/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/I2oz4GHYcVIV_Jmz5-s7xR4FWxZ1KwD4RQKnOkH2_8fVaAbotRMq0c5EM3CWgJJSoTzunEqTuxFNb8vJej9jZgvvKcgSp5B_RpSE-gk7j3kqCU8uexSKfwMnq2VX1u3TlmTuLxjxw1pspHxJj1hXJoasbLy075iMzGenvbQvVGY?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  77010,
+                       "sha256":  "ea4cb4a1c92ec830c668e5d9024f8d8a50e01d160e0bc3165d0fa243efa516a9",
+                       "references":  [
+                                          {
+                                              "article":  "第十二讲：帕乌斯托夫斯基——生活的诗意、艺术的自由与《金蔷薇》.md",
+                                              "alt":  "金蔷薇 \\- 帕乌斯托夫斯基\\(Konstantin Paustovsky\\) \\(2010年版\\) \\| Wx\\-Library 电子书下载"
+                                          }
+                                      ]
+                   },
+                   {
+                       "local_path":  "assets/images/lectures/13-witnesses/001.jpg",
+                       "retrieved_from":  "https://images.openai.com/static-rsc-4/dASC1yr33njvzep_DTAyFIWbt_OaRKWMxQkAW_kiC5w805ksCs4tzd0iDeJ1-Zg1McPGWYvyZeIwq88QSZjm7mDobf9ReI6CA1K2thDO0epCXHRzz2GJcs_GoumXSOGXN0V3eEzo4b7h4uL3-gKGaFjR3PehNSUV_ZYqTVfe9xY?purpose=inline",
+                       "media_type":  "image/jpeg",
+                       "bytes":  13557,
+                       "sha256":  "0ea393e7203b825ac70af3d622c693deb420bcb80f0ef47a9dd7f971f7a7da19",
+                       "references":  [
+                                          {
+                                              "article":  "第十三讲：帕斯捷尔纳克、索尔仁尼琴与格罗斯曼——历史的苦难、知识分子的良知与永恒的自由.md",
+                                              "alt":  "博客來\\-一切都在流動"
+                                          }
+                                      ]
+                   }
+               ]
+}

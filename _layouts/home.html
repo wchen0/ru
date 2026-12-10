@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="eyebrow">俄罗斯文学经典的当代意义</p>
+  <h1>在文学中，重新理解<br>自由、苦难与人的尊严</h1>
+  <p class="hero-intro">从十九世纪黄金时代到二十世纪的历史见证，十二篇课程笔记串联作家、作品与时代。</p>
+</section>
+
+<section class="lecture-section" aria-labelledby="lecture-list-title">
+  <div class="section-heading">
+    <h2 id="lecture-list-title">课程笔记</h2>
+    <span>共 12 讲</span>
+  </div>
+  {% assign lectures = site.pages | where: "article", true | sort: "order" %}
+  <div class="lecture-grid">
+    {% for lecture in lectures %}
+      <a class="lecture-card" href="{{ lecture.url | relative_url }}">
+        <span class="lecture-number">第 {{ lecture.order }} 讲</span>
+        <h3>{{ lecture.short_title | default: lecture.title }}</h3>
+        {% if lecture.subtitle %}<p>{{ lecture.subtitle }}</p>{% endif %}
+        <span class="card-link">阅读全文 <span aria-hidden="true">→</span></span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% assign stripped_content = content | strip %}
+{% if stripped_content != empty %}
+<section class="home-note prose">{{ stripped_content }}</section>
+{% endif %}

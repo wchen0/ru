@@ -1,0 +1,20 @@
+title: 俄罗斯文学课程笔记
+description: 从普希金到索尔仁尼琴，重读俄罗斯文学经典及其当代意义。
+lang: zh-CN
+url: https://wchen0.github.io
+baseurl: /ru
+repository: wchen0/ru
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: pretty
+timezone: Asia/Shanghai
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
