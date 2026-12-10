@@ -1,29 +1,19 @@
 ---
 layout: default
 ---
-{% assign lectures = site.pages | where: "article", true | sort: "order" %}
-
-<details class="mobile-lecture-nav">
-  <summary>课程目录</summary>
-  <nav aria-label="移动端课程目录">
-    {% for lecture in lectures %}
-      <a {% if lecture.url == page.url %}class="active" aria-current="page"{% endif %} href="{{ lecture.url | relative_url }}">
-        <span>{{ lecture.order }}</span>{{ lecture.short_title | default: lecture.title }}
-      </a>
-    {% endfor %}
+<details class="mobile-article-toc">
+  <summary>本文目录</summary>
+  <nav id="mobile-article-toc" aria-label="移动端本文目录">
+    <p class="toc-placeholder">正在生成目录…</p>
   </nav>
 </details>
 
 <div class="reading-layout">
-  <aside class="lecture-sidebar">
+  <aside class="article-sidebar">
     <a class="back-link" href="{{ '/' | relative_url }}">← 返回全部课程</a>
-    <p class="sidebar-title">课程目录</p>
-    <nav aria-label="课程目录">
-      {% for lecture in lectures %}
-        <a {% if lecture.url == page.url %}class="active" aria-current="page"{% endif %} href="{{ lecture.url | relative_url }}">
-          <span>{{ lecture.order }}</span>{{ lecture.short_title | default: lecture.title }}
-        </a>
-      {% endfor %}
+    <p class="toc-title">本文目录</p>
+    <nav id="article-toc" class="article-toc" aria-label="本文目录">
+      <p class="toc-placeholder">正在生成目录…</p>
     </nav>
   </aside>
 
@@ -32,3 +22,5 @@ layout: default
     <div class="article-end" aria-hidden="true">※</div>
   </article>
 </div>
+
+<script src="{{ '/assets/js/article-toc.js' | relative_url }}" defer></script>
